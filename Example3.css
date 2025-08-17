@@ -1,0 +1,59 @@
+/* General page styling */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #e3f2fd, #fce4ec);
+    margin: 0;
+    padding: 20px;
+}
+
+/* Heading styling */
+h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* Input boxes styling */
+input[type="text"] {
+    padding: 8px;
+    width: 150px;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    margin: 5px;
+    transition: border 0.3s;
+}
+
+input[type="text"]:focus {
+    border-color: #42a5f5;
+    outline: none;
+}
+
+/* Buttons styling */
+button {
+    background-color: #42a5f5;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    margin: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #1ee5caee;
+}
+
+/* Result text */
+p {
+    font-size: 18px;
+    color: #333;
+    text-align: center;
+}
+
+#result {
+    font-weight: bold;
+    color: #d32f2f;
+}
